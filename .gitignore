@@ -1,0 +1,67 @@
+# Python
+
+pycache/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+
+venv/
+env/
+ENV/
+.venv/
+
+# Django
+
+*.log
+db.sqlite3
+media/
+
+# Static files (agar collectstatic ishlatsang)
+
+staticfiles/
+
+# Environment variables
+
+.env
+
+# IDE / Editor
+
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Coverage / testing
+
+.coverage
+htmlcov/
+.tox/
+
+# Migrations (ixtiyoriy, lekin odatda qoldiriladi)
+
+# */migrations/*
+
+# !*/migrations/init.py
+
+# Node (agar frontend qo‘shsang)
+
+node_modules/
+
+# Build files
+
+dist/
+build/
+config
+.config
+.config/
+config/
+midle
+.midle
+.midle/
+midle/
